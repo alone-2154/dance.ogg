@@ -157,7 +157,7 @@ public class SubDance implements ModInitializer {
                     String[] p = line.split(" ");
                     if (p.length != 7) continue;
                     run(server, "execute at " + id + " run summon minecraft:block_display ~ ~ ~ " + String.format(Locale.ROOT,
-                            "{%s,teleport_duration:2,block_state:{Name:\"minecraft:%s\"},transformation:{left_rotation:[0f,0f,0f,1f],"
+                            "{%s,teleport_duration:2,block_state:{id:\"minecraft:%s\"},transformation:{left_rotation:[0f,0f,0f,1f],"
                             + "right_rotation:[0f,0f,0f,1f],translation:[%sf,%sf,%sf],scale:[%sf,%sf,%sf]}}",
                             tags, p[6], p[0], p[1], p[2], p[3], p[4], p[5]));
                 }
