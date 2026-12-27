@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "subdance",
+  "version": "1.0.0",
+  "name": "Sub Dance",
+  "description": "Companions that dance when someone subscribes",
+  "environment": "*",
+  "entrypoints": { "main": ["com.noxeryn.subdance.SubDance"] },
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "fabric-api": "*", "java": ">=25" }
+}
